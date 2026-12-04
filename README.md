@@ -161,3 +161,55 @@ Egy recept a `RECIPES` tömbben:
 
 A saját receptek azért kapnak 10000-től induló `id`-t, hogy soha ne akadjanak össze a
 beépített receptek (1–128) számaival.
+
+## Telefonra: appként a főképernyőn (iPhone és Android)
+
+Az oldal telepíthető webapp (PWA): a főképernyőre téve saját ikonnal, böngészősáv
+nélkül, teljes képernyőn indul, és **internet nélkül is megnyílik** — a receptek
+szövege offline is olvasható.
+
+**iPhone (Safari — fontos, hogy Safari legyen, nem Chrome):**
+
+1. Nyisd meg az élő oldalt Safariban.
+2. Alul a **Megosztás** gomb (négyzet felfelé mutató nyíllal).
+3. Görgess le: **Főképernyőre** → **Hozzáadás**.
+4. Az ikon megjelenik a főképernyőn; innentől onnan indul.
+
+Az első indításnál legyen net: ekkor tölti le magát offline használatra. Utána
+repülőgép üzemmódban is működik.
+
+**Android (Chrome):** ⋮ menü → *Alkalmazás telepítése* / *Hozzáadás a kezdőképernyőhöz*.
+
+### Mi működik offline, és mi nem
+
+| | offline |
+|---|---|
+| Receptek listája, keresés, kategóriák | ✅ |
+| Teljes szövegű (zöld „Offline") receptek | ✅ |
+| Szerkesztés és új recept felvitele | ✅ (a böngésző tárolójába ment) |
+| Receptfotók | ⚠️ csak az, amit online már látott egyszer |
+| „Eredeti oldal megnyitása" gomb | ❌ nethez kötött |
+| ☁ Feltöltés a tárhelyre | ❌ nethez kötött |
+
+### Hogyan jut el hozzá a frissítés
+
+Az oldal induláskor, ha van net, mindig a tárhelyen lévő friss változatot tölti be,
+és azt teszi el offline használatra. Tehát feltöltés (☁ gomb vagy push) után a telefonon
+a **következő indításnál** jelenik meg az új tartalom. Ha egyszer nincs net, a
+legutóbb letöltött példányt kapja.
+
+### A PWA fájljai
+
+| fájl | mi ez |
+|---|---|
+| `manifest.json` | az app neve, ikonjai, színei, teljes képernyős indítás |
+| `sw.js` | service worker: ettől működik offline |
+| `icons/` | az alkalmazásikonok (192, 512, maskable, apple-touch) |
+
+A `sw.js` tetején lévő `VERSION` értéket akkor érdemes emelni (`v1` → `v2`), ha a
+gyorsítótárazás módján változtatsz — ilyenkor minden eszköz eldobja a régi gyorsítótárat.
+A receptek frissüléséhez erre nincs szükség.
+
+**Figyelem:** a service worker csak `https://`-en (és `localhost`-on) működik. A fájlra
+duplán kattintva megnyitott `index.html` ugyanúgy használható, csak a főképernyős,
+offline üzemmód marad ki.
