@@ -1,0 +1,8 @@
+# A rendrakás biztonsági mentése
+index.html.bak
+
+# A gyűjtő munkafájljai (letöltött oldalak, képek, részeredmények) — bármikor újratermelődnek
+gyujto/adat/
+
+__pycache__/
+.venv/

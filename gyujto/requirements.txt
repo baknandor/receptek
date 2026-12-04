@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+# Nem kötelező:
+#   playwright -> a --bongeszo módhoz (anti-bot védett oldalak, pl. nosalty)
+#   Pillow     -> a --kep-beagyaz módban a nagy fotók kicsinyítéséhez

@@ -1,0 +1,246 @@
+{
+  "_leiras": "Átnézhető javítási lista a receptadatokhoz. Az eszkozok/rendrakas.py ez alapján írja át az index.html-t. Minden tételnél ott az indok. Amivel nem értesz egyet, töröld vagy írd át, és futtasd újra.",
+  "javitasok": [
+    {
+      "id": 23,
+      "uj": {
+        "title": "Csokis keksztorta"
+      },
+      "indok": "A cím „Desszert” volt — a valódi név a linkből (nosalty: csokis-keksztorta)."
+    },
+    {
+      "id": 24,
+      "uj": {
+        "title": "Csokis babapiskótás süti"
+      },
+      "indok": "A cím „Desszert” volt (nosalty: csokis-babapiskotas-suti-odzsitol)."
+    },
+    {
+      "id": 25,
+      "uj": {
+        "title": "Kekszes almás süti"
+      },
+      "indok": "A cím „Desszert” volt (nosalty: kekszes-almas-suti)."
+    },
+    {
+      "id": 26,
+      "uj": {
+        "title": "Kiflipuding"
+      },
+      "indok": "A cím „Desszert” volt (nosalty: kiflipuding)."
+    },
+    {
+      "id": 63,
+      "uj": {
+        "title": "Nutellamisu pohárban"
+      },
+      "indok": "A cím „Desszert” volt (nosalty: nutellamisu-poharban)."
+    },
+    {
+      "id": 27,
+      "uj": {
+        "title": "Chilis krumpli",
+        "category": "Köretek, egytálételek",
+        "source": "jolkifoztem.hu"
+      },
+      "indok": "A cím „Leves, főétel” volt, és a levesek közt állt, pedig chilis krumpli. A forrás neve is el volt gépelve (jolkifoztehu)."
+    },
+    {
+      "id": 28,
+      "uj": {
+        "title": "Zöldborsóleves"
+      },
+      "indok": "A cím „Leves, főétel” volt (aprosef: zoldborso_leves_recept). Leves, marad a kategória."
+    },
+    {
+      "id": 29,
+      "uj": {
+        "title": "Nokedli",
+        "category": "Köretek, egytálételek"
+      },
+      "indok": "A cím „Leves, főétel” volt, és a levesek közt állt, pedig nokedli — köret."
+    },
+    {
+      "id": 30,
+      "uj": {
+        "title": "Megunhatatlan csirke",
+        "category": "Húsételek, főételek"
+      },
+      "indok": "A cím „Leves, főétel” volt, és a levesek közt állt, pedig csirkerecept."
+    },
+    {
+      "id": 34,
+      "uj": {
+        "title": "Tejszínes-sajtos csirkés tészta",
+        "category": "Tészták"
+      },
+      "note_hozzafuz": "A levélben „Bakonyi sertésragu” címmel szerepelt, de a link ehhez a recepthez vezet.",
+      "indok": "A cím és a link két különböző étel volt; a link az irányadó. Így a „Bakonyi sertésragu” nem szerepel háromszor."
+    },
+    {
+      "id": 40,
+      "uj": {
+        "title": "Őszi zöldséges pulyka",
+        "category": "Húsételek, főételek"
+      },
+      "note_hozzafuz": "A levélben „Nagyon finom mexikói csirkés tészta” címmel szerepelt, de a link ehhez a recepthez vezet.",
+      "indok": "A cím és a link két különböző étel volt; a 39-es az igazi mexikói csirkés tészta."
+    },
+    {
+      "id": 90,
+      "uj": {
+        "title": "Meggyes-túrós muffin"
+      },
+      "note_hozzafuz": "A levélben „5 perces meggyes-túrós” néven szerepelt; a link a muffinos változatra mutat.",
+      "indok": "Azonos című volt a 12-essel, pedig a link a 15 perces muffinos változat."
+    },
+    {
+      "id": 100,
+      "uj": {
+        "title": "Karácsonyi hópihe golyó",
+        "category": "Édességek, sütemények"
+      },
+      "note_hozzafuz": "A levélben a cím helyén ez a megjegyzés állt: „Eritrit helyett 6 dkg cukor”.",
+      "indok": "A cím valójában egy megjegyzés volt, nem névi azonosítás; a kategória sem stimmelt (Egyéb / főétel)."
+    },
+    {
+      "id": 101,
+      "uj": {
+        "title": "Töltött édesburgonya sajttal"
+      },
+      "indok": "A „Töltött édesburi” rövidítés volt; a link szerinti teljes név érthetőbb."
+    },
+    {
+      "id": 107,
+      "uj": {
+        "title": "Mini hot dog",
+        "category": "Reggeli, pékáru, snack"
+      },
+      "note_hozzafuz": "A levélben „Leveles virslis” néven szerepelt.",
+      "indok": "A cím a linkből pontosítva; az „Egyéb / főétel” kategória nem illett rá."
+    },
+    {
+      "id": 58,
+      "uj": {
+        "category": "Ötletek, gyűjtemények"
+      },
+      "indok": "Nem egy recept, hanem 12 receptet felsoroló cikk."
+    },
+    {
+      "id": 80,
+      "uj": {
+        "category": "Ötletek, gyűjtemények"
+      },
+      "indok": "Nem egy recept, hanem 14 receptet felsoroló cikk."
+    },
+    {
+      "id": 81,
+      "uj": {
+        "category": "Ötletek, gyűjtemények"
+      },
+      "indok": "Nem egy recept, hanem 11 egytálételt felsoroló cikk."
+    },
+    {
+      "id": 85,
+      "uj": {
+        "title": "8 recept muffinformában",
+        "category": "Ötletek, gyűjtemények"
+      },
+      "note_hozzafuz": "A levélben „Tejszínes sonkás rakott csirkemell” néven szerepelt; a link egy gyűjtőcikkre mutat. Az igazi tejszínes sonkás rakott csirkemell a 84-es.",
+      "indok": "Gyűjtőcikk, ráadásul a 84-essel azonos címmel szerepelt."
+    },
+    {
+      "id": 11,
+      "uj": {
+        "category": "Krémek, mártogatók"
+      },
+      "indok": "A pizzaszósz alapszósz, nem reggeli/pékáru."
+    },
+    {
+      "id": 15,
+      "uj": {
+        "category": "Köretek, egytálételek"
+      },
+      "indok": "A címe szerint is egytálétel (hús + burgonya egy tepsiben)."
+    },
+    {
+      "id": 54,
+      "uj": {
+        "category": "Tészták"
+      },
+      "indok": "A „spagettitorta” sós, húsos tésztaétel, nem sütemény."
+    },
+    {
+      "id": 57,
+      "uj": {
+        "category": "Húsételek, főételek"
+      },
+      "indok": "Pörkölt nokedlivel — főétel, nem reggeli."
+    },
+    {
+      "id": 73,
+      "uj": {
+        "category": "Húsételek, főételek"
+      },
+      "indok": "Csirkekuglóf: csirkéből készül, a desszertek közt állt."
+    },
+    {
+      "id": 77,
+      "uj": {
+        "category": "Köretek, egytálételek"
+      },
+      "indok": "Rakott burgonya — a desszertek közt állt."
+    },
+    {
+      "id": 127,
+      "uj": {
+        "category": "Köretek, egytálételek"
+      },
+      "indok": "A címe szerint is egytálétel (csirkecomb rizzsel egy edényben)."
+    },
+    {
+      "id": 120,
+      "uj": {
+        "title": "Sült tarja savanyú káposztával, karikaburgonyával"
+      },
+      "indok": "Az eredeti címben rövidítés volt („sav káposztával”)."
+    },
+    {
+      "id": 123,
+      "uj": {
+        "title": "Citromos zöldfűszeres csirkenyársak"
+      },
+      "indok": "Elgépelt cím volt: „Citromos zőldfűszeees csirkenyárs”."
+    },
+    {
+      "id": 102,
+      "uj": {
+        "url": "http://www.walajuli.hu/2020/12/virslivel-toltott-bundas-kenyer.html"
+      },
+      "indok": "A link domainje el volt gépelve (wwww.alajuli.hu — a pont egy karakterrel arrébb csúszott), így biztosan nem nyílt meg."
+    },
+    {
+      "id": 9,
+      "uj": {
+        "steps": [],
+        "offline": false
+      },
+      "note": "A levélben ehhez csak egy dokumentum-hivatkozás szerepelt (Facebook doc), ami időközben megszűnt. Maga a recept nem volt leírva.",
+      "indok": "Teljesnek (offline) volt jelölve, pedig nem recept van benne, hanem egy magyarázat — az a megjegyzés mezőbe való."
+    },
+    {
+      "id": 33,
+      "note_hozzafuz": "A levélben ehhez az ételhez egy másik forrás is szerepelt (bezzeganya.reblog.hu), de az a link már nem él.",
+      "indok": "A 33-as és a 35-ös ugyanaz az étel volt két forrásból; a 35-ös linkje halott, ezért összevonva."
+    }
+  ],
+  "uj_kategoria_emoji": {
+    "Ötletek, gyűjtemények": "📋"
+  },
+  "torlesek": [
+    {
+      "id": 35,
+      "indok": "Duplikátum: ugyanaz a Bakonyi sertésragu, mint a 33-as, és a linkje (bezzeganya.reblog.hu) már nem él. Az információja a 33-as megjegyzésébe került."
+    }
+  ]
+}
