@@ -67,13 +67,15 @@ def main():
                          else f"`{mezo}`: {len(regi or [])} elem → {len(uj)} elem")
             if not szaraz:
                 r[mezo] = uj
-        if "note" in tetel:
+        if "note" in tetel and (r.get("note") or "") != tetel["note"]:
             sorok.append("megjegyzés cserélve")
             if not szaraz:
                 r["note"] = tetel["note"]
         if "note_hozzafuz" in tetel:
             meglevo = (r.get("note") or "").strip()
-            uj_note = (meglevo + " " + tetel["note_hozzafuz"]).strip() if meglevo else tetel["note_hozzafuz"]
+            # csak akkor fűzzük hozzá, ha még nincs benne — a script többször is futtatható
+            uj_note = meglevo if tetel["note_hozzafuz"] in meglevo else \
+                (meglevo + " " + tetel["note_hozzafuz"]).strip()
             if uj_note != meglevo:
                 sorok.append("megjegyzés kiegészítve")
                 if not szaraz:
@@ -81,6 +83,19 @@ def main():
         if sorok:
             valtozott += 1
             naplo.append(f"- **{tetel['id']}. {r['title']}** — {'; '.join(sorok)}  \n  _{tetel['indok']}_")
+
+    # törlések (összevont vagy fölösleges tételek)
+    if adat.get("torlesek"):
+        naplo += ["", "## Törlések", ""]
+        for tetel in adat["torlesek"]:
+            r = index.get(tetel["id"])
+            if r is None:
+                continue
+            naplo.append(f"- **{tetel['id']}. {r['title']}** törölve  \n  _{tetel['indok']}_")
+            print(f"  törölve: {tetel['id']}. {r['title']}")
+            if not szaraz:
+                del index[tetel["id"]]
+        receptek = [r for r in receptek if r["id"] in index]
 
     # status egységesítése
     naplo += ["", "## A `status` mező egységesítése", ""]
