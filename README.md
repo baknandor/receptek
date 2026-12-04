@@ -162,6 +162,19 @@ Egy recept a `RECIPES` tömbben:
 A saját receptek azért kapnak 10000-től induló `id`-t, hogy soha ne akadjanak össze a
 beépített receptek (1–128) számaival.
 
+## Eszközök a repóban
+
+| mappa | mi ez |
+|---|---|
+| `gyujto/` | a hiányzó receptek letöltése az eredeti oldalakról — [leírás](gyujto/README.md) |
+| `eszkozok/ellenoriz.py` | adatellenőrzés: duplikátumok, rossz kategória, elcsúszott cím és link |
+| `eszkozok/rendrakas.py` | az `eszkozok/javitasok.json`-ban rögzített javítások alkalmazása |
+
+```bash
+python3 eszkozok/ellenoriz.py          # mi nem stimmel most
+python3 gyujto/receptgyujto.py allapot # mennyi recept hiányos
+```
+
 ## Telefonra: appként a főképernyőn (iPhone és Android)
 
 Az oldal telepíthető webapp (PWA): a főképernyőre téve saját ikonnal, böngészősáv
