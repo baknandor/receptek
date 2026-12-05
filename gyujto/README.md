@@ -5,6 +5,24 @@ elkészítés, tehát net nélkül nem használható. Ez a program végigmegy ez
 linkeken, letölti a recepteket, kinyeri belőlük a szöveget, és visszaírja őket az
 `index.html`-be.
 
+## Windowson a legegyszerűbb
+
+A repó gyökerében van egy indítóscript, ami mindent elvégez (Python-környezet,
+függőségek, begyűjtés, beolvasztás, ellenőrzés). PowerShellben, a repó mappájában:
+
+```powershell
+.\futtat.ps1
+```
+
+Ha a PowerShell nem engedi futtatni:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\futtat.ps1
+```
+
+Windowson a parancs **`py`** vagy **`python`**, nem `python3` — az alábbi, kézi
+lépéseknél erre figyelj (`py gyujto\receptgyujto.py gyujt`).
+
 ## Telepítés
 
 ```bash

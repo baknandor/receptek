@@ -167,6 +167,7 @@ beépített receptek (1–128) számaival.
 | mappa | mi ez |
 |---|---|
 | `gyujto/` | a hiányzó receptek letöltése az eredeti oldalakról — [leírás](gyujto/README.md) |
+| `futtat.ps1` | Windowson egy paranccsal lefuttatja az egész begyűjtést |
 | `eszkozok/ellenoriz.py` | adatellenőrzés: duplikátumok, rossz kategória, elcsúszott cím és link |
 | `eszkozok/rendrakas.py` | az `eszkozok/javitasok.json`-ban rögzített javítások alkalmazása |
 
